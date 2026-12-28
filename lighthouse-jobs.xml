@@ -2,8 +2,8 @@
 <rss version="2.0">
   <channel>
     <title>Lighthouse Credit Union Careers</title>
-    <lastBuildDate>2026-12-28T17:21:03.667Z</lastBuildDate>
-    <jobCount>9</jobCount>
+    <lastBuildDate>2026-12-28T17:36:05.890Z</lastBuildDate>
+    <jobCount>10</jobCount>
     <item>
       <guid>654820484</guid>
       <title>Senior Software Engineer</title>
@@ -63,6 +63,18 @@
       <employmentType>Non-Exempt - FT</employmentType>
       <category>retail</category>
       <sourceLocation>{&quot;location&quot;:{&quot;address_line_1&quot;:&quot;9 Members Way&quot;,&quot;country&quot;:&quot;USA&quot;,&quot;city&quot;:&quot;Dover&quot;,&quot;state&quot;:&quot;NH&quot;,&quot;zip&quot;:&quot;03820&quot;},&quot;primary_location&quot;:null,&quot;primaryLocation&quot;:null,&quot;job_location&quot;:null,&quot;jobLocation&quot;:null}</sourceLocation>
+    </item>
+    <item>
+      <guid>654802328</guid>
+      <title>Teller / Member Service Representative I</title>
+      <link>https://secure7.saashr.com/ta/6149420.careers?CareersSearch=&amp;lang=en-US</link>
+      <location>Kittery, ME</location>
+      <city>Kittery</city>
+      <state>ME</state>
+      <address>Building 14</address>
+      <employmentType>Non-Exempt - FT</employmentType>
+      <category>retail</category>
+      <sourceLocation>{&quot;location&quot;:{&quot;address_line_1&quot;:&quot;Building 14&quot;,&quot;country&quot;:&quot;USA&quot;,&quot;city&quot;:&quot;Kittery&quot;,&quot;state&quot;:&quot;ME&quot;,&quot;zip&quot;:&quot;03904&quot;},&quot;primary_location&quot;:null,&quot;primaryLocation&quot;:null,&quot;job_location&quot;:null,&quot;jobLocation&quot;:null}</sourceLocation>
     </item>
     <item>
       <guid>654800332</guid>
