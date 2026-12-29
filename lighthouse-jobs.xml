@@ -2,7 +2,7 @@
 <rss version="2.0">
   <channel>
     <title>Lighthouse Credit Union Careers</title>
-    <lastBuildDate>2026-12-29T20:51:04.345Z</lastBuildDate>
+    <lastBuildDate>2026-12-29T21:06:03.176Z</lastBuildDate>
     <jobCount>10</jobCount>
     <item>
       <guid>671551364</guid>
@@ -17,16 +17,16 @@
       <sourceLocation>{&quot;location&quot;:{&quot;address_line_1&quot;:&quot;694 Columbus Avenue&quot;,&quot;country&quot;:&quot;USA&quot;,&quot;city&quot;:&quot;Rochester&quot;,&quot;state&quot;:&quot;NH&quot;,&quot;zip&quot;:&quot;03867&quot;},&quot;primary_location&quot;:null,&quot;primaryLocation&quot;:null,&quot;job_location&quot;:null,&quot;jobLocation&quot;:null}</sourceLocation>
     </item>
     <item>
-      <guid>654821061</guid>
-      <title>Branch Manager</title>
+      <guid>654820484</guid>
+      <title>Senior Software Engineer</title>
       <link>https://secure7.saashr.com/ta/6149420.careers?CareersSearch=&amp;lang=en-US</link>
-      <location>Biddeford, ME</location>
-      <city>Biddeford</city>
-      <state>ME</state>
-      <address>1 Pool Street</address>
-      <employmentType>Exempt - FT</employmentType>
-      <category>retail</category>
-      <sourceLocation>{&quot;location&quot;:{&quot;address_line_1&quot;:&quot;1 Pool Street&quot;,&quot;country&quot;:&quot;USA&quot;,&quot;city&quot;:&quot;Biddeford&quot;,&quot;state&quot;:&quot;ME&quot;,&quot;zip&quot;:&quot;04005&quot;},&quot;primary_location&quot;:null,&quot;primaryLocation&quot;:null,&quot;job_location&quot;:null,&quot;jobLocation&quot;:null}</sourceLocation>
+      <location>Dover, NH</location>
+      <city>Dover</city>
+      <state>NH</state>
+      <address>This job is Remote</address>
+      <employmentType></employmentType>
+      <category>hq</category>
+      <sourceLocation>{&quot;location&quot;:{&quot;address_line_1&quot;:&quot;This job is Remote&quot;,&quot;country&quot;:&quot;USA&quot;,&quot;city&quot;:&quot;Dover&quot;,&quot;state&quot;:&quot;NH&quot;,&quot;zip&quot;:&quot;03820&quot;},&quot;primary_location&quot;:null,&quot;primaryLocation&quot;:null,&quot;job_location&quot;:null,&quot;jobLocation&quot;:null}</sourceLocation>
     </item>
     <item>
       <guid>654817548</guid>
